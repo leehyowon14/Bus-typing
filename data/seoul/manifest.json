@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-08-14T12:00:16+00:00",
+  "license": {
+    "name": "공공누리 제1유형 (출처표시)",
+    "url": "https://www.kogl.or.kr/info/licenseType1.do"
+  },
+  "sources": [
+    {
+      "dataset_key": "stops",
+      "dataset_page": "https://data.seoul.go.kr/dataList/OA-15067/S/1/datasetView.do",
+      "filename": "서울시버스정류소위치정보(20260804).xlsx",
+      "source_date": "2026-08-04",
+      "sha256": "67fe6ba73370f00c3025d5b4291e9a318722c0637ff08507f16521596e298e4c",
+      "size_bytes": 740744
+    },
+    {
+      "dataset_key": "route_stops",
+      "dataset_page": "https://data.seoul.go.kr/dataList/OA-1095/S/1/datasetView.do",
+      "filename": "서울시버스노선별정류소정보(20260804).xlsx",
+      "source_date": "2026-08-04",
+      "sha256": "97066f015032df4635174e49b8cbe1e40c679aad98c48bdcb4cef15f54b4937d",
+      "size_bytes": 3251800
+    },
+    {
+      "dataset_key": "route_metadata",
+      "dataset_page": "https://data.seoul.go.kr/dataList/OA-15066/F/1/datasetView.do",
+      "filename": "서울시버스노선기본정보(20260804).xlsx",
+      "source_date": "2026-08-04",
+      "sha256": "037a73d9437c8cb1f3944d1edfd48c35316a32a30ec163830a0bb1d8789922ff",
+      "size_bytes": 199109
+    }
+  ],
+  "counts": {
+    "stop_count": 13100,
+    "route_count": 718,
+    "route_stop_count": 41676,
+    "route_only_stop_count": 1861,
+    "metadata_only_route_count": 5,
+    "routes_with_sequence_gaps": 7
+  }
+}
